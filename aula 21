@@ -1,0 +1,33 @@
+// Aula 21 - Pensando Algoritmos
+// Curso Técnico Profissional em Desenvolvimento de Sistemas
+// Programação Back-End I - 3ª Série
+
+// Função para calcular a média de números
+function calcularMedia(numeros) {
+    let soma = 0;
+    for (let numero of numeros) {
+        soma += numero;
+    }
+    return soma / numeros.length;
+}
+
+// Teste da função calcularMedia
+console.log("Média:", calcularMedia([5, 7, 9, 6])); // Saída esperada: 6.75
+
+// Função para verificar se um número é par ou ímpar
+function verificaParOuImpar(numero) {
+    return numero % 2 === 0 ? "Par" : "Ímpar";
+}
+
+// Teste da função verificaParOuImpar
+console.log("Número 10 é:", verificaParOuImpar(10)); // Saída esperada: Par
+console.log("Número 7 é:", verificaParOuImpar(7));   // Saída esperada: Ímpar
+
+// Função para retornar apenas números maiores que 5
+function maioresQueCinco(numeros) {
+    return numeros.filter(n => n > 5);
+}
+
+// Teste da função maioresQueCinco
+console.log("Números maiores que 5:", maioresQueCinco([2, 4, 6, 8, 10]));
+// Saída esperada: [6, 8, 10]
